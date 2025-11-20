@@ -1,0 +1,12 @@
+nrel_segment
+<- sc_node_non_role_relation;
+=> nrel_main_idtf:
+    [сегмент*]
+    (*
+        <- lang_ru;;
+    *);
+=> nrel_first_domain:
+    concept_segmentation_process;
+=> nrel_second_domain:
+    concept_visually_observed_object;
+

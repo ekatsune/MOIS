@@ -1,0 +1,53 @@
+@search_detected_objects_template = {
+    rrel_init_template: {
+        rrel_template: [*
+            @input_param1 = (.._specific_image <- concept_specific_image);;
+            nrel_input_image -> (.._specific_image <- .._segmentation_process);;
+            @output_param1 = (.._segmentation_process <- concept_segmentation_process);;
+        *];
+        rrel_template_input_params: {
+            @input_param1
+        };
+        rrel_template_output_params: {
+            @output_param1
+        }
+    } (* <- nrel_search_set_template;; *);
+    rrel_next_template: {
+        rrel_init_template: {
+            rrel_template: [*
+                @input_param1 = (.._segmentation_process <- concept_segmentation_process);;
+                nrel_segment -> (.._segmentation_process -> .._visually_observed_object);;
+                @output_param1 = (.._visually_observed_object <- concept_visually_observed_object);;
+            *];
+            rrel_template_input_params: {
+                @input_param1
+            };
+            rrel_template_output_params: {
+                @output_param1
+            }
+        } (* <- nrel_search_set_template;; *);
+        rrel_next_template: {
+            rrel_init_template: {
+                rrel_template: [*
+                    @input_param1 = (.._visually_observed_object <- concept_visually_observed_object);;
+                    nrel_detected_objects -> (.._visually_observed_object => .._detected_object);;
+                    @output_param1 = (.._detected_object <- lang_ru);;
+                *];
+                rrel_template_input_params: {
+                    @input_param1
+                };
+                rrel_template_output_params: {
+                    @output_param1
+                }
+            } (* <- nrel_search_template;; *)
+        } (* <- nrel_fixed_search_strategy_template;; *)
+    } (* <- nrel_fixed_search_strategy_template;; *)
+};;
+
+@search_detected_objects_template
+<- nrel_fixed_search_strategy_template;
+=> nrel_main_idtf:
+    [Шаблон поиска обнаруженных объектов]
+    (*
+        <- lang_ru;;
+    *);;

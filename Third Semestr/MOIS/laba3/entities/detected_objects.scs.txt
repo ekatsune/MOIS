@@ -1,0 +1,30 @@
+cat
+<- concept_biological_object;
+=> nrel_detected_object;
+    (*
+       <- lang_ru;;
+    *);;
+
+blanket
+<- concept_artificial_object;
+=> nrel_detected_object:
+    [одеяло]
+    (*
+       <- lang_ru;;
+    *);;
+
+poster
+<- concept_artificial_object;
+=> nrel_detected_object:
+    [постер]
+    (*
+        <- lang_ru;;
+    *);;
+
+wall
+<- concept_artificial_object;
+=> nrel_detected_object:
+    [стена]
+    (*
+        <- lang_ru;;
+    *);;

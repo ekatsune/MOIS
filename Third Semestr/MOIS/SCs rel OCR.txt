@@ -1,0 +1,39 @@
+rrel_optical_character_recognition
+=> nrel_main_idtf:
+	[оптическое распознавание символов]
+	(*
+		<-lang_ru;;
+	*);
+=> nrel_main_idtf:
+	[optical character recognition]
+	(*
+		<-lang_en;;
+	*);
+=> nrel_inclusion:
+	rrel_membership;
+<- rrel_explored_relation:
+	subject_domain_of_machine_vision;
+=> nrel_definitional_domain:
+	…
+	(*
+		<= nrel_set_union: {
+			concept_Machine_vision;
+			concept_OCR_subtasks; 
+		};;
+	*);
+=> nrel_first_domain:
+	concept_Machine_vision;
+=> nrel_second_domain:
+	concept_OCR_subtasks;
+<- сoncept_Image_processing_method;
+=> nrel_inclusion:
+	rrel_simple_optical_character_recognition;
+	rrel_intelligent_character_recognition; 
+=> nrel_definition:
+	[Оптическое распознавание символов - 
+	 это процесс преобразования изображения 
+	 текста в машиночитаемый текстовый формат.]
+	(*
+		<- lang_ru;;
+	*);
+	

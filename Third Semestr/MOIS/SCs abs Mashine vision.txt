@@ -1,0 +1,29 @@
+concept_machine_vision
+=> nrel_main_idtf:
+	[Машинное зрение]
+	(*
+		<-lang_ru;;
+	*);
+=> nrel_main_idtf:
+	[Machine vision]
+	(*
+		<-lang_en;;
+	*);
+<- rrel_explored_concept:
+	subdject_domain_of_machine_vision;
+=> nrel_inclusion:
+	concept_Image_classification;
+	concept_Object_detection;
+	concept_Object_tracking;
+	concept_Segmentation;
+	concept_Content-based_image_data_extraction;
+=> nrel_definition:
+	[Машинное зрение — это технология, 
+	 которую машины используют для 
+	 автоматического распознавания 
+	 изображений и их точного и 
+	 эффективного описания.]
+	(*
+		<- lang_ru;;
+	*);
+	

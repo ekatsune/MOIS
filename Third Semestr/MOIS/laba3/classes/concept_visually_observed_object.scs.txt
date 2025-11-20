@@ -1,0 +1,10 @@
+concept_visually_observed_object
+<- sc_node_class;
+=> nrel_main_idtf:
+    [визуально наблюдаемый объект]
+    (*
+        <- lang_ru;;
+    *);;
+=> nrel_inclusion:
+    nrel_artificial_object;
+    nrel_biological_object;

@@ -1,0 +1,13 @@
+nrel_image
+<- sc_node_non_role_relation;
+=> nrel_main_idtf:
+    [изображение*]
+    (*
+        <- lang_ru;;
+    *);
+=> nrel_inclusion:
+    nrel_input_image;
+    nrel_abstract_visual_structure_of_an_image;
+=> nrel_first_domain:
+    concept_segmentation_process;
+

@@ -1,0 +1,17 @@
+cat_photo
+<- sc_link;
+=> nrel_main_idtf:
+    [фото кота]
+    (*
+       <- lang_ru;;
+    *);
+<- concept_specific_photo;
+<- nrel_image;
+=> nrel_date_of_creation:
+    2025_11_18;
+=> nrel_permission:
+    1920_1080;
+=> nrel_color_depth:
+    24_bit;
+<= nrel_input_image:
+    concept_segmentation_process;;

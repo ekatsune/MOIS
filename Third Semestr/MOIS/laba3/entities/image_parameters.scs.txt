@@ -1,0 +1,23 @@
+24_bit
+<- concept_image_parameter;
+=> nrel_main_idtf:
+    [24 бит]
+    (*
+       <- lang_ru;;
+    *);;
+
+1920_1080
+<- concept_image_parameter;
+=> nrel_main_idtf:
+    [1920*1080]
+    (*
+       <- lang_ru;;
+    *);;
+
+2025_11_18
+<- concept_image_parameter;
+=> nrel_main_idtf:
+    [2025-11-18]
+    (*
+        <- lang_ru;;
+    *);;
